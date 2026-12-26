@@ -1,79 +1,30 @@
-# Portfolio Website
+# Shasidhar Rodda — Engineering portfolio
 
-This is a personal portfolio website built using React. The website showcases various projects, skills, and experiences.
+Personal portfolio focused on software engineering, conversational AI, backend services and selected public projects.
 
-## Table of Contents
+## Development
 
-- [Features](#features)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Components](#components)
-- [Contributing](#contributing)
+Use Node.js and npm.
 
-
-## Features
-
-- Responsive design
-- Dynamic content rendering
-- Easy navigation
-- Contact form
-- Showcasing projects and skills
-
-## Installation
-
-To get a local copy up and running, follow these steps:
-
-1. Clone the repository:
-
-    ```bash
-    git clone(https://github.com/Shasidharyadav/My-portfolio)
-    ```
-
-2. Navigate to the project directory:
-
-    ```bash
-    cd My-portfolio
-    ```
-
-3. Install dependencies:
-
-    ```bash
-    npm install
-    ```
-
-## Usage
-
-To start the development server:
-
-```bash
-npm start
+```sh
+npm ci
+npm run dev
 ```
-## Components
-The project consists of the following main components:
 
-- Navbar: Navigation bar for easy navigation between different sections of the website.
-src/components/Navbar.js
-- Home: The landing page showcasing an introduction.
-src/components/Home.js
-- About: A section describing personal details, skills, and experiences.
-src/components/About.js
-- Projects: A section highlighting projects educational background.
-src/components/Courses.js
-- Experiencer: A section detailing any internships or job experience.
-src/components/Teacher.js
-- Contact: A contact form for visitors to reach out.
-src/components/Contact.js
-- Footer: The footer containing social media links and other relevant information.
-src/components/Footer.js
+```sh
+npm run build
+npm run preview
+```
 
+The Vite production output is in `dist/`.
 
-### Contributing
-Contributions are welcome! If you have suggestions for improving the website, feel free to fork the repository and create a pull request.
+## Updating content
 
-- Fork the Project
-- Create your Feature Branch (git checkout -b feature/AmazingFeature)
-- Commit your Changes (git commit -m 'Add some AmazingFeature')
-- Push to the Branch (git push origin feature/AmazingFeature)
-- Open a Pull Request
-- Alternatively, you can open an issue to discuss what you would like to change.
+- `src/profile.js`: employment history, skills, project descriptions and public profile links.
+- `src/App.jsx`: page structure and biography.
+- `src/index.css`: responsive styling, keyboard focus and print styles.
+- `index.html`: page metadata.
 
+The portfolio intentionally uses public-safe descriptions of professional work and links to public project repositories. Keep confidential employer information, private application materials and client details out of the repository. No contact form credentials or third-party analytics are required by the current page.
+
+The print-profile action uses the browser's print dialog. The source links point to project repositories, not claims of live deployments.
