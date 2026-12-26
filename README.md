@@ -1,30 +1,20 @@
 # Shasidhar Rodda — Engineering portfolio
 
-Personal portfolio focused on software engineering, conversational AI, backend services and selected public projects.
+An editorial portfolio with real project screenshots and short engineering case studies.
 
 ## Development
-
-Use Node.js and npm.
 
 ```sh
 npm ci
 npm run dev
-```
-
-```sh
 npm run build
 npm run preview
 ```
 
-The Vite production output is in `dist/`.
+The refreshed page lives in `src/App.jsx`, `src/index.css`, and `src/profile.js`. Optimised project media are in `src/media/`.
 
-## Updating content
+The Hisaab walkthrough images come from the team's prototype review deck and depict example demo records. SurplusServe's dashboard image comes from the project's public repository. NetWeaver's chart presents repository-reported simulated evaluation data; it is not a production metric. Links point to the corresponding public code repositories.
 
-- `src/profile.js`: employment history, skills, project descriptions and public profile links.
-- `src/App.jsx`: page structure and biography.
-- `src/index.css`: responsive styling, keyboard focus and print styles.
-- `index.html`: page metadata.
+Professional experience uses public-safe language. Do not add client names, private employer data, confidential metrics, CVs or application history.
 
-The portfolio intentionally uses public-safe descriptions of professional work and links to public project repositories. Keep confidential employer information, private application materials and client details out of the repository. No contact form credentials or third-party analytics are required by the current page.
-
-The print-profile action uses the browser's print dialog. The source links point to project repositories, not claims of live deployments.
+The Hisaab gallery can switch between review and receipt screenshots. Native disclosure elements expand case studies; the footer print action opens the browser print dialog.
